@@ -1,0 +1,385 @@
+<!doctype html>
+<html lang="pl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>M. Bando Aesthetic — medycyna estetyczna | Kraków</title>
+    <meta
+      name="description"
+      content="M. Bando Aesthetic — Marcelina Bańdo. Medycyna estetyczna w Krakowie: terapie autologiczne, stymulatory tkankowe, modelowanie ust i zabiegi na skórę."
+    />
+    <meta name="theme-color" content="#f6f1ea" />
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%232a211c'/%3E%3Ctext x='50%25' y='58%25' text-anchor='middle' dominant-baseline='middle' font-family='Georgia,serif' font-style='italic' font-size='40' fill='%23d9c29b'%3EM%3C/text%3E%3C/svg%3E" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=Manrope:wght@300;400;500;600&family=Pinyon+Script&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="preconnect" href="https://images.unsplash.com" />
+  </head>
+
+  <body>
+    <!-- ═════════════ 1. HEADER ═════════════ -->
+    <header class="header" data-header>
+      <div class="container header__inner">
+        <a class="logo" href="#home" aria-label="M. Bando Aesthetic — strona główna">
+          <span class="logo__script">Marcelina</span>
+          <span class="logo__caption">Bando · aesthetic</span>
+        </a>
+
+        <nav class="nav" aria-label="Główna nawigacja" data-nav>
+          <ul class="nav__list">
+            <li><a class="nav__link" href="#uslugi">Usługi</a></li>
+            <li><a class="nav__link" href="#dlaczego">Pielęgnacja</a></li>
+            <li><a class="nav__link" href="#o-mnie">O mnie</a></li>
+            <li><a class="nav__link" href="#certyfikaty">Certyfikaty</a></li>
+            <li><a class="nav__link" href="#kontakt">Kontakt</a></li>
+          </ul>
+          <button class="btn btn--primary btn--sm nav__cta" type="button" data-modal-open="booking">
+            Umów wizytę
+          </button>
+        </nav>
+
+        <button class="burger" type="button" aria-label="Otwórz menu" aria-expanded="false" data-burger>
+          <span></span><span></span>
+        </button>
+      </div>
+    </header>
+
+    <main>
+      <!-- ═════════════ 2. HERO / SWIPER ═════════════ -->
+      <section class="hero" id="home" aria-label="Aktualności i promocje">
+        <div class="swiper hero__swiper" data-hero-swiper>
+          <div class="swiper-wrapper" data-hero-slides>
+            <!-- слайди рендерить JS з масиву heroSlides (src/js/hero.js) -->
+          </div>
+
+          <div class="hero__controls container">
+            <div class="hero__pagination" data-hero-pagination></div>
+            <div class="hero__arrows">
+              <button class="hero__arrow" type="button" aria-label="Poprzedni slajd" data-hero-prev>
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7" /></svg>
+              </button>
+              <button class="hero__arrow" type="button" aria-label="Następny slajd" data-hero-next>
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7" /></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ═════════════ 3. USŁUGI (масив + делегування) ═════════════ -->
+      <section class="section services" id="uslugi">
+        <div class="container">
+          <div class="section-head" data-aos="fade-up">
+            <p class="eyebrow">Oferta</p>
+            <h2 class="section-title">Usługi stworzone <em>z troską</em></h2>
+            <p class="section-lead">
+              Każdy zabieg zaczynam od rozmowy. Słucham, oceniam potrzeby skóry i dobieram terapię, która da
+              naturalny, zadbany efekt.
+            </p>
+          </div>
+
+          <ul class="services__list" data-services-list>
+            <!-- картки рендерить JS (src/js/services.js) -->
+          </ul>
+
+          <div class="services__more" data-aos="fade-up">
+            <a class="btn btn--ghost" data-owner="booksy" target="_blank" rel="noopener noreferrer">
+              Pełny cennik na Booksy ↗
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- ═════════════ 4. DLACZEGO PIELĘGNACJA ═════════════ -->
+      <section class="section care" id="dlaczego">
+        <div class="container care__inner">
+          <figure class="care__media" data-aos="fade-right">
+            <img data-img="care" alt="Spokojne wnętrze gabinetu z ręcznikiem i kosmetykami" loading="lazy" />
+            <figcaption class="care__badge">
+              <span class="care__badge-num">5,0&nbsp;★</span>
+              <span class="care__badge-text">średnia ocena z 13 opinii na Booksy</span>
+            </figcaption>
+          </figure>
+
+          <div class="care__content" data-aos="fade-left">
+            <p class="eyebrow">Dlaczego to ważne</p>
+            <h2 class="section-title">Skóra pamięta <em>każdą troskę</em></h2>
+            <p>
+              Stres, brak snu, słońce i upływ czasu zostawiają ślad — skóra traci nawilżenie, jędrność i blask.
+              Regularna, mądrze dobrana pielęgnacja to nie luksus, lecz inwestycja w zdrowie i pewność siebie.
+            </p>
+            <ul class="care__points">
+              <li>
+                <span class="care__icon" aria-hidden="true">01</span>
+                <div>
+                  <h3>Regeneracja od środka</h3>
+                  <p>Terapie autologiczne i stymulatory pobudzają skórę, by sama odbudowywała kolagen.</p>
+                </div>
+              </li>
+              <li>
+                <span class="care__icon" aria-hidden="true">02</span>
+                <div>
+                  <h3>Profilaktyka zamiast pośpiechu</h3>
+                  <p>Łatwiej utrzymać dobrą kondycję skóry, niż odbudowywać ją po latach zaniedbań.</p>
+                </div>
+              </li>
+              <li>
+                <span class="care__icon" aria-hidden="true">03</span>
+                <div>
+                  <h3>Naturalny efekt</h3>
+                  <p>Celem jest świeża, wypoczęta skóra — wyglądasz jak Ty, tylko w najlepszej wersji.</p>
+                </div>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- ═════════════ 5. O MNIE ═════════════ -->
+      <section class="section about" id="o-mnie">
+        <div class="container about__inner">
+          <div class="about__content" data-aos="fade-up">
+            <p class="eyebrow">O mnie</p>
+            <h2 class="section-title">Cześć, jestem <span class="script">Marcelina</span></h2>
+            <p class="about__lead">
+              Wierzę, że piękno zaczyna się od zdrowej skóry i dobrego samopoczucia.
+            </p>
+            <p>
+              Prowadzę gabinet M. Bando Aesthetic w Krakowie. Zajmuję się medycyną estetyczną: terapiami
+              autologicznymi, stymulatorami tkankowymi, modelowaniem ust i zabiegami pielęgnacyjnymi na skórę.
+              Moją misją jest poprawiać jakość życia innych poprzez piękno — tak, by każda osoba wychodziła
+              z gabinetu pewniejsza siebie. Tworzę też autorskie terapie łączone, dopasowane do potrzeb skóry.
+            </p>
+            <blockquote class="about__quote">
+              „Każda osoba, która wychodzi z mojego gabinetu z uśmiechem, jest dla mnie najlepszą nagrodą.”
+              <cite>— Marcelina</cite>
+            </blockquote>
+            <dl class="about__stats">
+              <div><dt>5,0</dt><dd>ocena na Booksy</dd></div>
+              <div><dt>13</dt><dd>opinii 5★</dd></div>
+              <div><dt>20+</dt><dd>zabiegów w ofercie</dd></div>
+            </dl>
+          </div>
+
+          <figure class="about__media" data-aos="zoom-in-up">
+            <img data-img="about" alt="Portret kobiety o zadbanej, promiennej cerze" loading="lazy" />
+            <span class="about__frame" aria-hidden="true"></span>
+          </figure>
+        </div>
+      </section>
+
+      <!-- ═════════════ 6. CERTYFIKATY ═════════════ -->
+      <section class="section certificates" id="certyfikaty">
+        <div class="container">
+          <div class="section-head" data-aos="fade-up">
+            <p class="eyebrow">Kwalifikacje</p>
+            <h2 class="section-title">Certyfikaty i <em>szkolenia</em></h2>
+            <p class="section-lead">Kliknij certyfikat, aby zobaczyć go w powiększeniu.</p>
+          </div>
+
+          <ul class="certificates__list" data-cert-list>
+            <li data-aos="fade-up" data-aos-delay="0">
+              <button class="cert" type="button" data-cert-src="./certs/cert-1.svg" data-cert-title="Medycyna estetyczna">
+                <img src="./certs/cert-1.svg" alt="Certyfikat: Medycyna estetyczna" loading="lazy" />
+                <span class="cert__title">Medycyna estetyczna</span>
+              </button>
+            </li>
+            <li data-aos="fade-up" data-aos-delay="100">
+              <button class="cert" type="button" data-cert-src="./certs/cert-2.svg" data-cert-title="Terapie osoczem bogatopłytkowym">
+                <img src="./certs/cert-2.svg" alt="Certyfikat: Terapie osoczem bogatopłytkowym" loading="lazy" />
+                <span class="cert__title">Terapie osoczem</span>
+              </button>
+            </li>
+            <li data-aos="fade-up" data-aos-delay="200">
+              <button class="cert" type="button" data-cert-src="./certs/cert-3.svg" data-cert-title="Modelowanie ust kwasem hialuronowym">
+                <img src="./certs/cert-3.svg" alt="Certyfikat: Modelowanie ust kwasem hialuronowym" loading="lazy" />
+                <span class="cert__title">Modelowanie ust</span>
+              </button>
+            </li>
+            <li data-aos="fade-up" data-aos-delay="300">
+              <button class="cert" type="button" data-cert-src="./certs/cert-4.svg" data-cert-title="Stymulatory tkankowe">
+                <img src="./certs/cert-4.svg" alt="Certyfikat: Stymulatory tkankowe" loading="lazy" />
+                <span class="cert__title">Stymulatory tkankowe</span>
+              </button>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- ═════════════ 8. LOKALIZACJA / KONTAKT ═════════════ -->
+      <section class="section location" id="kontakt">
+        <div class="container location__inner">
+          <div class="location__info" data-aos="fade-up">
+            <p class="eyebrow">Kontakt</p>
+            <h2 class="section-title">Zapraszam <em>do gabinetu</em></h2>
+
+            <ul class="location__list">
+              <li>
+                <span class="location__label">Adres</span>
+                <a class="location__value" data-owner="address" target="_blank" rel="noopener noreferrer"></a>
+              </li>
+              <li>
+                <span class="location__label">Telefon</span>
+                <a class="location__value" data-owner="phone"></a>
+              </li>
+              <li>
+                <span class="location__label">E-mail</span>
+                <a class="location__value" data-owner="email"></a>
+              </li>
+              <li>
+                <span class="location__label">Godziny</span>
+                <span class="location__value" data-owner="hours"></span>
+              </li>
+              <li>
+                <span class="location__label">Udogodnienia</span>
+                <span class="location__value" data-owner="amenities"></span>
+              </li>
+            </ul>
+
+            <div class="location__actions">
+              <button class="btn btn--primary" type="button" data-modal-open="contact">Napisz wiadomość</button>
+              <a class="btn btn--ghost" data-owner="booksy" target="_blank" rel="noopener noreferrer">Booksy ↗</a>
+            </div>
+          </div>
+
+          <div class="location__map" data-aos="fade-up" data-aos-delay="150">
+            <iframe data-map title="Mapa dojazdu do gabinetu" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- ═════════════ 9. FOOTER ═════════════ -->
+    <footer class="footer">
+      <div class="container footer__inner">
+        <div class="footer__brand">
+          <a class="logo logo--light" href="#home" aria-label="M. Bando Aesthetic — na górę strony">
+            <span class="logo__script">Marcelina</span>
+            <span class="logo__caption">Bando · aesthetic</span>
+          </a>
+          <p class="footer__text">Medycyna estetyczna i pielęgnacja skóry w Krakowie. Naturalny efekt, indywidualne podejście.</p>
+        </div>
+
+        <nav class="footer__nav" aria-label="Nawigacja w stopce">
+          <h3 class="footer__title">Menu</h3>
+          <ul>
+            <li><a href="#uslugi">Usługi</a></li>
+            <li><a href="#dlaczego">Pielęgnacja</a></li>
+            <li><a href="#o-mnie">O mnie</a></li>
+            <li><a href="#certyfikaty">Certyfikaty</a></li>
+            <li><a href="#kontakt">Kontakt</a></li>
+          </ul>
+        </nav>
+
+        <div class="footer__contact">
+          <h3 class="footer__title">Kontakt</h3>
+          <ul>
+            <li><a data-owner="phone"></a></li>
+            <li><a data-owner="email"></a></li>
+            <li><a data-owner="instagram" target="_blank" rel="noopener noreferrer">Instagram ↗</a></li>
+            <li><a data-owner="booksy" target="_blank" rel="noopener noreferrer">Booksy ↗</a></li>
+          </ul>
+          <div class="footer__buttons">
+            <button class="btn btn--gold btn--sm" type="button" data-modal-open="booking">Umów wizytę</button>
+            <button class="btn btn--outline-light btn--sm" type="button" data-modal-open="contact">Napisz</button>
+          </div>
+        </div>
+      </div>
+      <div class="container footer__bottom">
+        <p>© <span data-year></span> M. Bando Aesthetic · Marcelina Bańdo. Wszelkie prawa zastrzeżone.</p>
+        <p>Design &amp; code: <a href="https://github.com/Danieltykhonov" target="_blank" rel="noopener noreferrer">Danylo Tykhonov</a></p>
+      </div>
+    </footer>
+
+    <!-- ═════════════ MODAL: ZAPIS NA WIZYTĘ ═════════════ -->
+    <div class="backdrop" data-modal="booking" aria-hidden="true">
+      <div class="modal" role="dialog" aria-modal="true" aria-labelledby="booking-title">
+        <button class="modal__close" type="button" aria-label="Zamknij" data-modal-close>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" /></svg>
+        </button>
+        <p class="eyebrow">Rezerwacja</p>
+        <h2 class="modal__title" id="booking-title">Umów <em>wizytę</em></h2>
+        <p class="modal__text">Zostaw dane — oddzwonię lub odpiszę, aby potwierdzić termin.</p>
+
+        <form class="form" data-form="booking" novalidate>
+          <div class="form__row">
+            <label class="field">
+              <span class="field__label">Imię</span>
+              <input class="field__input" type="text" name="name" autocomplete="given-name" required minlength="2" />
+            </label>
+            <label class="field">
+              <span class="field__label">Telefon</span>
+              <input class="field__input" type="tel" name="phone" autocomplete="tel" required pattern="[+0-9\s\-]{9,}" />
+            </label>
+          </div>
+          <label class="field">
+            <span class="field__label">Usługa</span>
+            <select class="field__input" name="service" required data-service-select></select>
+          </label>
+          <label class="field">
+            <span class="field__label">Preferowany termin <small>(opcjonalnie)</small></span>
+            <input class="field__input" type="text" name="date" placeholder="np. czwartek po 16:00" />
+          </label>
+          <label class="field">
+            <span class="field__label">Komentarz <small>(opcjonalnie)</small></span>
+            <textarea class="field__input" name="message" rows="3"></textarea>
+          </label>
+          <label class="check">
+            <input type="checkbox" name="consent" required />
+            <span>Wyrażam zgodę na przetwarzanie danych w celu kontaktu.</span>
+          </label>
+          <button class="btn btn--primary btn--block" type="submit">Wyślij zgłoszenie</button>
+        </form>
+        <p class="modal__alt">
+          Wolisz od razu wybrać termin?
+          <a data-owner="booksy" target="_blank" rel="noopener noreferrer">Zarezerwuj na Booksy ↗</a>
+        </p>
+      </div>
+    </div>
+
+    <!-- ═════════════ 7. MODAL: KONTAKT ═════════════ -->
+    <div class="backdrop" data-modal="contact" aria-hidden="true">
+      <div class="modal" role="dialog" aria-modal="true" aria-labelledby="contact-title">
+        <button class="modal__close" type="button" aria-label="Zamknij" data-modal-close>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" /></svg>
+        </button>
+        <p class="eyebrow">Kontakt</p>
+        <h2 class="modal__title" id="contact-title">Napisz <em>do mnie</em></h2>
+        <p class="modal__text">Masz pytanie o zabieg lub przeciwwskazania? Odpowiem najszybciej, jak to możliwe.</p>
+
+        <form class="form" data-form="contact" novalidate>
+          <label class="field">
+            <span class="field__label">Imię</span>
+            <input class="field__input" type="text" name="name" autocomplete="name" required minlength="2" />
+          </label>
+          <label class="field">
+            <span class="field__label">E-mail</span>
+            <input class="field__input" type="email" name="email" autocomplete="email" required />
+          </label>
+          <label class="field">
+            <span class="field__label">Wiadomość</span>
+            <textarea class="field__input" name="message" rows="5" required minlength="10"></textarea>
+          </label>
+          <button class="btn btn--primary btn--block" type="submit">Wyślij wiadomość</button>
+        </form>
+      </div>
+    </div>
+
+    <!-- ═════════════ MODAL: PODGLĄD CERTYFIKATU ═════════════ -->
+    <div class="backdrop backdrop--dark" data-modal="certificate" aria-hidden="true">
+      <div class="modal modal--image" role="dialog" aria-modal="true" aria-label="Podgląd certyfikatu">
+        <button class="modal__close modal__close--light" type="button" aria-label="Zamknij" data-modal-close>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" /></svg>
+        </button>
+        <img class="modal__image" src="" alt="" data-cert-preview />
+        <p class="modal__caption" data-cert-caption></p>
+      </div>
+    </div>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
